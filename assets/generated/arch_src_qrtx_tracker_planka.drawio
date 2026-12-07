@@ -1,0 +1,18 @@
+<mxfile>
+<diagram id="arch_src_qrtx_tracker_planka__src_qrtx_tracker_planka" name="Imports from src/qrtx-tracker-planka">
+<mxGraphModel dx="1000" dy="500" grid="0" tooltips="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1000" pageHeight="500" background="#0f172a" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<object id="n_src_qrtx_tracker_planka" label="src/qrtx-tracker-planka" tooltip="src/qrtx-tracker-planka"><mxCell style="rounded=1;whiteSpace=wrap;fillColor=#1e293b;strokeColor=#2dd4bf;strokeWidth=2;fontColor=#f1f5f9;fontSize=15" vertex="1" parent="1"><mxGeometry x="20" y="45" width="200" height="84" as="geometry"/></mxCell></object>
+<object id="n_src_qrtx_tracker_planka_provider" label="src/qrtx-tracker-planka/provider" tooltip="src/qrtx-tracker-planka/provider"><mxCell style="rounded=1;whiteSpace=wrap;fillColor=#1e293b;strokeColor=#94a3b8;strokeWidth=2;fontColor=#f1f5f9;fontSize=15" vertex="1" parent="1"><mxGeometry x="260" y="45" width="200" height="84" as="geometry"/></mxCell></object>
+<object id="n_src_qrtx_tracker_planka_provider_fakeapi" label="src/qrtx-tracker-planka/provider/fakeapi" tooltip="src/qrtx-tracker-planka/provider/fakeapi"><mxCell style="rounded=1;whiteSpace=wrap;fillColor=#1e293b;strokeColor=#e879f9;strokeWidth=2;fontColor=#f1f5f9;fontSize=15;opacity=35;textOpacity=35" vertex="1" parent="1"><mxGeometry x="520" y="45" width="200" height="84" as="geometry"/></mxCell></object>
+<object id="n_src_qrtx_wiki_gcs" label="src/qrtx-wiki-gcs" tooltip="src/qrtx-wiki-gcs"><mxCell style="rounded=1;whiteSpace=wrap;fillColor=#1e293b;strokeColor=#2dd4bf;strokeWidth=2;fontColor=#f1f5f9;fontSize=15;opacity=35;textOpacity=35" vertex="1" parent="1"><mxGeometry x="780" y="45" width="200" height="84" as="geometry"/></mxCell></object>
+<object id="n_src_qrtx_wiki_github" label="src/qrtx-wiki-github" tooltip="src/qrtx-wiki-github"><mxCell style="rounded=1;whiteSpace=wrap;fillColor=#1e293b;strokeColor=#2dd4bf;strokeWidth=2;fontColor=#f1f5f9;fontSize=15;opacity=35;textOpacity=35" vertex="1" parent="1"><mxGeometry x="20" y="213" width="200" height="84" as="geometry"/></mxCell></object>
+<object id="n_src_qrtx_wiki_http" label="src/qrtx-wiki-http" tooltip="src/qrtx-wiki-http"><mxCell style="rounded=1;whiteSpace=wrap;fillColor=#1e293b;strokeColor=#2dd4bf;strokeWidth=2;fontColor=#f1f5f9;fontSize=15;opacity=35;textOpacity=35" vertex="1" parent="1"><mxGeometry x="260" y="213" width="200" height="84" as="geometry"/></mxCell></object>
+<object id="n_src_qrtx_wiki_s3" label="src/qrtx-wiki-s3" tooltip="src/qrtx-wiki-s3"><mxCell style="rounded=1;whiteSpace=wrap;fillColor=#1e293b;strokeColor=#2dd4bf;strokeWidth=2;fontColor=#f1f5f9;fontSize=15;opacity=35;textOpacity=35" vertex="1" parent="1"><mxGeometry x="520" y="213" width="200" height="84" as="geometry"/></mxCell></object>
+<mxCell id="e1" value="1. imports" style="endArrow=classic;curved=1;strokeColor=#cbd5e1;strokeWidth=2;fontColor=#e2e8f0;labelBackgroundColor=#0f172a" edge="1" parent="1" source="n_src_qrtx_tracker_planka" target="n_src_qrtx_tracker_planka_provider"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>
