@@ -1,5 +1,5 @@
 <!-- qrtx:begin architecture -->
-Call finder: type-checked
+Call finder: syntactic
 
 ### Architecture overview: qrtx
 
@@ -79,12 +79,12 @@ Call finder: type-checked
 | src/core/wiki/objstore/objstoretest | vector | `src/core/wiki/objstore/objstoretest` |
 | src/qrtx | user | `src/qrtx` |
 
-**Calls from src/qrtx (type-checked)**
+#### Calls from src/qrtx (syntactic)
 
 1. src/qrtx → src/core: calls NewIndex
 2. src/core → src/core/tasksmd: calls ParseTasksMD
 
-![Calls from src/qrtx (type-checked)](assets/generated/arch_src_core__src_qrtx.svg)
+![Calls from src/qrtx (syntactic)](assets/generated/arch_src_core__src_qrtx.svg)
 
 ```mermaid
 flowchart LR
@@ -94,6 +94,8 @@ flowchart LR
   src_qrtx -->|1 calls NewIndex| src_core
   src_core -->|2 calls ParseTasksMD| src_core_tasksmd
 ```
+
+_Not in this flow:_ [src/core/cli](architecture#code-srccorecli) · [src/core/e2e/fakeplugin](architecture#code-srccoree2efakeplugin) · [src/core/skills](architecture#code-srccoreskills) · [src/core/testroot](architecture#code-srccoretestroot) · [src/core/tracker](architecture#code-srccoretracker) · [src/core/wiki](architecture#code-srccorewiki) · [src/core/wiki/fs](architecture#code-srccorewikifs) · [src/core/wiki/objstore](architecture#code-srccorewikiobjstore) · [src/core/wiki/objstore/objstoretest](architecture#code-srccorewikiobjstoreobjstoretest)
 
 [Edit in draw.io](assets/generated/arch_src_core.drawio)
 
@@ -130,19 +132,19 @@ flowchart LR
 | src/qrtx-tracker-kaneo/provider | ext | `src/qrtx-tracker-kaneo/provider` |
 | src/qrtx-tracker-kaneo/provider/fakeapi | compute | `src/qrtx-tracker-kaneo/provider/fakeapi` |
 
-**Calls from src/qrtx-tracker-github (type-checked)**
+#### Calls from src/qrtx-tracker-github (syntactic)
 
 1. src/qrtx-tracker-github → src/qrtx-kit: calls Main
 
-**Calls from src/qrtx-tracker-jira (type-checked)**
+#### Calls from src/qrtx-tracker-jira (syntactic)
 
 1. src/qrtx-tracker-jira → src/qrtx-kit: calls Main
 
-**Calls from src/qrtx-tracker-kaneo (type-checked)**
+#### Calls from src/qrtx-tracker-kaneo (syntactic)
 
 1. src/qrtx-tracker-kaneo → src/qrtx-kit: calls Main
 
-![Calls from src/qrtx-tracker-github (type-checked)](assets/generated/arch_src_qrtx_kit__src_qrtx_tracker_github.svg)
+![Calls from src/qrtx-tracker-github (syntactic)](assets/generated/arch_src_qrtx_kit__src_qrtx_tracker_github.svg)
 
 ```mermaid
 flowchart LR
@@ -151,7 +153,9 @@ flowchart LR
   src_qrtx_tracker_github -->|1 calls Main| src_qrtx_kit
 ```
 
-![Calls from src/qrtx-tracker-jira (type-checked)](assets/generated/arch_src_qrtx_kit__src_qrtx_tracker_jira.svg)
+_Not in this flow:_ [src/qrtx-kit/kittest](architecture#code-srcqrtx-kitkittest) · [src/qrtx-telemetry](architecture#code-srcqrtx-telemetry) · [src/qrtx-tracker-github/provider](architecture#code-srcqrtx-tracker-githubprovider) · [src/qrtx-tracker-github/provider/fakeapi](architecture#code-srcqrtx-tracker-githubproviderfakeapi) · [src/qrtx-tracker-jira](architecture#code-srcqrtx-tracker-jira) · [src/qrtx-tracker-jira/provider](architecture#code-srcqrtx-tracker-jiraprovider) · [src/qrtx-tracker-jira/provider/fakeapi](architecture#code-srcqrtx-tracker-jiraproviderfakeapi) · [src/qrtx-tracker-kaneo](architecture#code-srcqrtx-tracker-kaneo) · [src/qrtx-tracker-kaneo/provider](architecture#code-srcqrtx-tracker-kaneoprovider) · [src/qrtx-tracker-kaneo/provider/fakeapi](architecture#code-srcqrtx-tracker-kaneoproviderfakeapi)
+
+![Calls from src/qrtx-tracker-jira (syntactic)](assets/generated/arch_src_qrtx_kit__src_qrtx_tracker_jira.svg)
 
 ```mermaid
 flowchart LR
@@ -160,7 +164,9 @@ flowchart LR
   src_qrtx_tracker_jira -->|1 calls Main| src_qrtx_kit
 ```
 
-![Calls from src/qrtx-tracker-kaneo (type-checked)](assets/generated/arch_src_qrtx_kit__src_qrtx_tracker_kaneo.svg)
+_Not in this flow:_ [src/qrtx-kit/kittest](architecture#code-srcqrtx-kitkittest) · [src/qrtx-telemetry](architecture#code-srcqrtx-telemetry) · [src/qrtx-tracker-github](architecture#code-srcqrtx-tracker-github) · [src/qrtx-tracker-github/provider](architecture#code-srcqrtx-tracker-githubprovider) · [src/qrtx-tracker-github/provider/fakeapi](architecture#code-srcqrtx-tracker-githubproviderfakeapi) · [src/qrtx-tracker-jira/provider](architecture#code-srcqrtx-tracker-jiraprovider) · [src/qrtx-tracker-jira/provider/fakeapi](architecture#code-srcqrtx-tracker-jiraproviderfakeapi) · [src/qrtx-tracker-kaneo](architecture#code-srcqrtx-tracker-kaneo) · [src/qrtx-tracker-kaneo/provider](architecture#code-srcqrtx-tracker-kaneoprovider) · [src/qrtx-tracker-kaneo/provider/fakeapi](architecture#code-srcqrtx-tracker-kaneoproviderfakeapi)
+
+![Calls from src/qrtx-tracker-kaneo (syntactic)](assets/generated/arch_src_qrtx_kit__src_qrtx_tracker_kaneo.svg)
 
 ```mermaid
 flowchart LR
@@ -168,6 +174,8 @@ flowchart LR
   src_qrtx_tracker_kaneo["src/qrtx-tracker-kaneo"]
   src_qrtx_tracker_kaneo -->|1 calls Main| src_qrtx_kit
 ```
+
+_Not in this flow:_ [src/qrtx-kit/kittest](architecture#code-srcqrtx-kitkittest) · [src/qrtx-telemetry](architecture#code-srcqrtx-telemetry) · [src/qrtx-tracker-github](architecture#code-srcqrtx-tracker-github) · [src/qrtx-tracker-github/provider](architecture#code-srcqrtx-tracker-githubprovider) · [src/qrtx-tracker-github/provider/fakeapi](architecture#code-srcqrtx-tracker-githubproviderfakeapi) · [src/qrtx-tracker-jira](architecture#code-srcqrtx-tracker-jira) · [src/qrtx-tracker-jira/provider](architecture#code-srcqrtx-tracker-jiraprovider) · [src/qrtx-tracker-jira/provider/fakeapi](architecture#code-srcqrtx-tracker-jiraproviderfakeapi) · [src/qrtx-tracker-kaneo/provider](architecture#code-srcqrtx-tracker-kaneoprovider) · [src/qrtx-tracker-kaneo/provider/fakeapi](architecture#code-srcqrtx-tracker-kaneoproviderfakeapi)
 
 [Edit in draw.io](assets/generated/arch_src_qrtx_kit.drawio)
 
@@ -198,7 +206,7 @@ flowchart LR
 | src/qrtx-wiki-http | user | `src/qrtx-wiki-http` |
 | src/qrtx-wiki-s3 | user | `src/qrtx-wiki-s3` |
 
-**Imports from src/qrtx-tracker-planka**
+#### Imports from src/qrtx-tracker-planka
 
 1. src/qrtx-tracker-planka → src/qrtx-tracker-planka/provider: imports
 
@@ -210,6 +218,8 @@ flowchart LR
   src_qrtx_tracker_planka_provider["src/qrtx-tracker-planka/provider"]
   src_qrtx_tracker_planka -->|1 imports| src_qrtx_tracker_planka_provider
 ```
+
+_Not in this flow:_ [src/qrtx-tracker-planka/provider/fakeapi](architecture#code-srcqrtx-tracker-plankaproviderfakeapi) · [src/qrtx-wiki-gcs](architecture#code-srcqrtx-wiki-gcs) · [src/qrtx-wiki-http](architecture#code-srcqrtx-wiki-http) · [src/qrtx-wiki-s3](architecture#code-srcqrtx-wiki-s3)
 
 [Edit in draw.io](assets/generated/arch_src_qrtx_tracker_planka.drawio)
 
@@ -253,7 +263,7 @@ flowchart LR
 | (0) codeindex_treesitter.go | compute | `src/core/codeindex_treesitter.go` |
 | (6) config.go | compute | `src/core/config.go` |
 | (5) constitution.go | compute | `src/core/constitution.go` |
-| 119 more files | compute | `src/core` |
+| 120 more files | compute | `src/core` |
 
 ![Code: src/core](assets/generated/code_src_core.svg)
 
