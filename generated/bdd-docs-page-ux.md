@@ -7,7 +7,7 @@
 | src/core | compute | `src/core` |
 | its HTML has no `id="back"`, no `id="up"` and no "Diagram" … | seed |  |
 
-**S1 (Q1)**
+#### S1 (Q1)
 
 1. a page has boxes that open diagrams → src/core: WHEN a page has boxes that open diagrams
 2. src/core → its HTML has no `id="back"`, no `id="up"` and no "Diagram" …: THEN its HTML has no `id="back"`, no `id="up"` and no "Diagram" …
@@ -33,7 +33,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | the breadcrumb shows the overview, the part and the code vi… | seed |  |
 
-**S2 (Q1)**
+#### S2 (Q1)
 
 1. the reader loads `architecture.html#<code view>` from a link → src/core: WHEN the reader loads `architecture.html#<code view>` from a link
 2. src/core → the breadcrumb shows the overview, the part and the code vi…: THEN the breadcrumb shows the overview, the part and the code vi…
@@ -59,7 +59,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | the earlier view shows again with the zoom it had, and Forw… | seed |  |
 
-**S3 (Q2)**
+#### S3 (Q2)
 
 1. the reader clicks a box and presses the browser's Back → src/core: WHEN the reader clicks a box and presses the browser's Back
 2. src/core → the earlier view shows again with the zoom it had, and Forw…: THEN the earlier view shows again with the zoom it had, and Forw…
@@ -85,7 +85,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | no tab row is written; WHEN it has two to four flows THEN a… | seed |  |
 
-**S4 (Q3)**
+#### S4 (Q3)
 
 1. a spec has one picture → src/core: WHEN a spec has one picture
 2. src/core → no tab row is written; WHEN it has two to four flows THEN a…: THEN no tab row is written; WHEN it has two to four flows THEN a…
@@ -111,7 +111,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | the guidance line is present; WHEN it has none THEN the lin… | seed |  |
 
-**S5 (Q4)**
+#### S5 (Q4)
 
 1. a page has `data-opens` → src/core: WHEN a page has `data-opens`
 2. src/core → the guidance line is present; WHEN it has none THEN the lin…: THEN the guidance line is present; WHEN it has none THEN the lin…
@@ -137,7 +137,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | no node label or title contains `part ` or the id `arch`, a… | seed |  |
 
-**S6 (Q5)**
+#### S6 (Q5)
 
 1. the architecture of a module with more than 12 packages in … → src/core: WHEN the architecture of a module with more than 12 packages in …
 2. src/core → no node label or title contains `part ` or the id `arch`, a…: THEN no node label or title contains `part ` or the id `arch`, a…
@@ -163,7 +163,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | its picture holds those boxes only and the same group has t… | seed |  |
 
-**S7 (Q6)**
+#### S7 (Q6)
 
 1. a flow of 4 steps is shown in a spec of 20 boxes → src/core: WHEN a flow of 4 steps is shown in a spec of 20 boxes
 2. src/core → its picture holds those boxes only and the same group has t…: THEN its picture holds those boxes only and the same group has t…
@@ -189,7 +189,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | the flow choice is one `select` with each flow title and "A… | seed |  |
 
-**S8 (Q6)**
+#### S8 (Q6)
 
 1. a spec has five or more flows → src/core: WHEN a spec has five or more flows
 2. src/core → the flow choice is one `select` with each flow title and "A…: THEN the flow choice is one `select` with each flow title and "A…
@@ -215,7 +215,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | the `.say` text is the step's own label, the position reads… | seed |  |
 
-**S9 (Q7)**
+#### S9 (Q7)
 
 1. the reader presses Next → src/core: WHEN the reader presses Next
 2. src/core → the `.say` text is the step's own label, the position reads…: THEN the `.say` text is the step's own label, the position reads…
@@ -241,7 +241,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | it is wrapped to two lines and only the end of the second i… | seed |  |
 
-**S10 (Q7)**
+#### S10 (Q7)
 
 1. a label is longer than one line → src/core: WHEN a label is longer than one line
 2. src/core → it is wrapped to two lines and only the end of the second i…: THEN it is wrapped to two lines and only the end of the second i…
@@ -267,7 +267,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | its svg has `<title>` and `<desc>` and the view has a list … | seed |  |
 
-**S11 (Q8)**
+#### S11 (Q8)
 
 1. a view is written → src/core: WHEN a view is written
 2. src/core → its svg has `<title>` and `<desc>` and the view has a list …: THEN its svg has `<title>` and `<desc>` and the view has a list …
@@ -293,7 +293,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | it is byte-identical to before, and `TestThemeContrast` sti… | seed |  |
 
-**S12 (Q9)**
+#### S12 (Q9)
 
 1. the standalone SVG or the wiki asset of a spec is rendered → src/core: WHEN the standalone SVG or the wiki asset of a spec is rendered
 2. src/core → it is byte-identical to before, and `TestThemeContrast` sti…: THEN it is byte-identical to before, and `TestThemeContrast` sti…
@@ -319,7 +319,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | clicking it still loads that page; WHEN the browser's Back … | seed |  |
 
-**S13 (Q9)**
+#### S13 (Q9)
 
 1. a box opens `other.html#v-x-y` → src/core: WHEN a box opens `other.html#v-x-y`
 2. src/core → clicking it still loads that page; WHEN the browser's Back …: THEN clicking it still loads that page; WHEN the browser's Back …
@@ -345,7 +345,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | the breadcrumb of either lists each diagram once and the pa… | seed |  |
 
-**S16 (Q1)**
+#### S16 (Q1)
 
 1. two diagrams open each other → src/core: WHEN two diagrams open each other
 2. src/core → the breadcrumb of either lists each diagram once and the pa…: THEN the breadcrumb of either lists each diagram once and the pa…
@@ -371,7 +371,7 @@ flowchart LR
 | src/core | compute | `src/core` |
 | the page's new rules add no transition or animation. | seed |  |
 
-**S14 (Q10)**
+#### S14 (Q10)
 
 1. the reader prefers reduced motion → src/core: WHEN the reader prefers reduced motion
 2. src/core → the page's new rules add no transition or animation.: THEN the page's new rules add no transition or animation.
