@@ -1,5 +1,5 @@
 <mxfile>
-<diagram id="arch_src_qrtx_kit__src_qrtx_tracker_github" name="Calls from src/qrtx-tracker-github (syntactic)">
+<diagram id="arch_src_qrtx_kit__src_qrtx_tracker_github" name="Calls from src/qrtx-tracker-github (type-checked)">
 <mxGraphModel dx="1000" dy="500" grid="0" tooltips="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1000" pageHeight="500" background="#0f172a" math="0" shadow="0">
 <root>
 <mxCell id="0"/>
@@ -20,7 +20,7 @@
 </root>
 </mxGraphModel>
 </diagram>
-<diagram id="arch_src_qrtx_kit__src_qrtx_tracker_jira" name="Calls from src/qrtx-tracker-jira (syntactic)">
+<diagram id="arch_src_qrtx_kit__src_qrtx_tracker_jira" name="Calls from src/qrtx-tracker-jira (type-checked)">
 <mxGraphModel dx="1000" dy="500" grid="0" tooltips="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1000" pageHeight="500" background="#0f172a" math="0" shadow="0">
 <root>
 <mxCell id="0"/>
@@ -41,7 +41,7 @@
 </root>
 </mxGraphModel>
 </diagram>
-<diagram id="arch_src_qrtx_kit__src_qrtx_tracker_kaneo" name="Calls from src/qrtx-tracker-kaneo (syntactic)">
+<diagram id="arch_src_qrtx_kit__src_qrtx_tracker_kaneo" name="Calls from src/qrtx-tracker-kaneo (type-checked)">
 <mxGraphModel dx="1000" dy="500" grid="0" tooltips="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1000" pageHeight="500" background="#0f172a" math="0" shadow="0">
 <root>
 <mxCell id="0"/>
