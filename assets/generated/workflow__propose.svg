@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="q-flow" viewBox="0 0 1000 596" width="1000" height="596" role="img" aria-label="Propose a change">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ar" d="M0 0L10 5L0 10z" fill="#cbd5e1"/></marker></defs>
+<style>
+:root{--q-bg:#0f172a;--q-title:#e2e8f0;--q-card:#1e293b;--q-text:#f1f5f9;--q-src:#94a3b8;--q-wire:#cbd5e1;--q-badge:#1e293b;--q-badgetext:#e2e8f0;--q-cap:#cbd5e1;--q-capdim:#94a3b8;--q-caplit:#ffffff;--q-dim:#cbd5e1;--q-lit:#2dd4bf;--q-glow:#fde047;--q-s0:#f472b6;--q-s1:#34d399;--q-s2:#60a5fa;--q-s3:#fbbf24;--q-s4:#a78bfa;--q-s5:#fb923c;--q-s6:#22d3ee;--q-s7:#f87171;--q-s8:#a3e635;--q-s9:#e879f9;--q-s10:#2dd4bf;--q-s11:#facc15;--q-s12:#38bdf8;--q-s13:#94a3b8;}
+@media (prefers-color-scheme: light){:root{--q-bg:#f8fafc;--q-title:#0f172a;--q-card:#ffffff;--q-text:#0f172a;--q-src:#475569;--q-wire:#475569;--q-badge:#e2e8f0;--q-badgetext:#0f172a;--q-cap:#334155;--q-capdim:#475569;--q-caplit:#0f172a;--q-dim:#64748b;--q-lit:#0f766e;--q-glow:#b45309;--q-s0:#db2777;--q-s1:#059669;--q-s2:#2563eb;--q-s3:#b45309;--q-s4:#7c3aed;--q-s5:#c2410c;--q-s6:#0e7490;--q-s7:#dc2626;--q-s8:#4d7c0f;--q-s9:#a21caf;--q-s10:#0f766e;--q-s11:#a16207;--q-s12:#0369a1;--q-s13:#64748b;}}
+svg.q-flow .bg{fill:var(--q-bg,#0f172a)}
+svg.q-flow .ti{fill:var(--q-title,#e2e8f0)}
+svg.q-flow .cd{fill:var(--q-card,#1e293b)}
+svg.q-flow .nl{fill:var(--q-text,#f1f5f9)}
+svg.q-flow .ns{fill:var(--q-src,#94a3b8)}
+svg.q-flow .ar{fill:var(--q-wire,#cbd5e1)}
+svg.q-flow .wire>path:first-of-type, svg.q-flow .relation>path:first-of-type, svg.q-flow path.relation{stroke:var(--q-wire,#cbd5e1)}
+svg.q-flow .glow{stroke:var(--q-glow,#fde047)}
+svg.q-flow .bd{fill:var(--q-badge,#1e293b)}
+svg.q-flow .bd{stroke:var(--q-wire,#cbd5e1)}
+svg.q-flow .bt{fill:var(--q-badgetext,#e2e8f0)}
+svg.q-flow .cap{fill:var(--q-cap,#cbd5e1)}
+svg.q-flow .legend:not(.c4l) rect{fill:var(--q-card,#1e293b)}
+svg.q-flow .legend text{fill:var(--q-title,#e2e8f0)}
+svg.q-flow [stroke="#f472b6"]{stroke:var(--q-s0,#f472b6)}
+svg.q-flow [stroke="#34d399"]{stroke:var(--q-s1,#34d399)}
+svg.q-flow [stroke="#60a5fa"]{stroke:var(--q-s2,#60a5fa)}
+svg.q-flow [stroke="#fbbf24"]{stroke:var(--q-s3,#fbbf24)}
+svg.q-flow [stroke="#a78bfa"]{stroke:var(--q-s4,#a78bfa)}
+svg.q-flow [stroke="#fb923c"]{stroke:var(--q-s5,#fb923c)}
+svg.q-flow [stroke="#22d3ee"]{stroke:var(--q-s6,#22d3ee)}
+svg.q-flow [stroke="#f87171"]{stroke:var(--q-s7,#f87171)}
+svg.q-flow [stroke="#a3e635"]{stroke:var(--q-s8,#a3e635)}
+svg.q-flow [stroke="#e879f9"]{stroke:var(--q-s9,#e879f9)}
+svg.q-flow [stroke="#2dd4bf"]{stroke:var(--q-s10,#2dd4bf)}
+svg.q-flow [stroke="#facc15"]{stroke:var(--q-s11,#facc15)}
+svg.q-flow [stroke="#38bdf8"]{stroke:var(--q-s12,#38bdf8)}
+svg.q-flow [stroke="#94a3b8"]{stroke:var(--q-s13,#94a3b8)}
+</style>
+<style>
+.wire.s1 .base{animation:b1 5.80s linear infinite}.wire.s1 .glow{animation:g1 5.80s linear infinite}.cap.s1{animation:c1 5.80s linear infinite}
+@keyframes b1{0.00%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}3.44%{stroke:#2dd4bf;stroke:var(--q-lit,#2dd4bf);stroke-width:3}20.68%{stroke:#2dd4bf;stroke:var(--q-lit,#2dd4bf);stroke-width:3}24.13%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}100%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}}
+@keyframes c1{0.00%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}3.44%{fill:#ffffff;fill:var(--q-caplit,#ffffff)}20.68%{fill:#ffffff;fill:var(--q-caplit,#ffffff)}24.13%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}100%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}}
+@keyframes g1{0.00%{stroke-dashoffset:10}20.68%{stroke-dashoffset:-100}100%{stroke-dashoffset:-100}}
+.wire.s2 .base{animation:b2 5.80s linear infinite}.wire.s2 .glow{animation:g2 5.80s linear infinite}.cap.s2{animation:c2 5.80s linear infinite}
+@keyframes b2{0%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}20.68%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}24.13%{stroke:#2dd4bf;stroke:var(--q-lit,#2dd4bf);stroke-width:3}41.37%{stroke:#2dd4bf;stroke:var(--q-lit,#2dd4bf);stroke-width:3}44.82%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}100%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}}
+@keyframes c2{0%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}20.68%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}24.13%{fill:#ffffff;fill:var(--q-caplit,#ffffff)}41.37%{fill:#ffffff;fill:var(--q-caplit,#ffffff)}44.82%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}100%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}}
+@keyframes g2{0%,20.68%{stroke-dashoffset:10}41.37%{stroke-dashoffset:-100}100%{stroke-dashoffset:-100}}
+.wire.s3 .base{animation:b3 5.80s linear infinite}.wire.s3 .glow{animation:g3 5.80s linear infinite}.cap.s3{animation:c3 5.80s linear infinite}
+@keyframes b3{0%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}41.37%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}44.82%{stroke:#2dd4bf;stroke:var(--q-lit,#2dd4bf);stroke-width:3}62.06%{stroke:#2dd4bf;stroke:var(--q-lit,#2dd4bf);stroke-width:3}65.51%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}100%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}}
+@keyframes c3{0%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}41.37%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}44.82%{fill:#ffffff;fill:var(--q-caplit,#ffffff)}62.06%{fill:#ffffff;fill:var(--q-caplit,#ffffff)}65.51%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}100%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}}
+@keyframes g3{0%,41.37%{stroke-dashoffset:10}62.06%{stroke-dashoffset:-100}100%{stroke-dashoffset:-100}}
+.wire.s4 .base{animation:b4 5.80s linear infinite}.wire.s4 .glow{animation:g4 5.80s linear infinite}.cap.s4{animation:c4 5.80s linear infinite}
+@keyframes b4{0%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}62.06%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}65.51%{stroke:#2dd4bf;stroke:var(--q-lit,#2dd4bf);stroke-width:3}82.75%{stroke:#2dd4bf;stroke:var(--q-lit,#2dd4bf);stroke-width:3}86.20%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}100%{stroke:#cbd5e1;stroke:var(--q-dim,#cbd5e1);stroke-width:2}}
+@keyframes c4{0%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}62.06%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}65.51%{fill:#ffffff;fill:var(--q-caplit,#ffffff)}82.75%{fill:#ffffff;fill:var(--q-caplit,#ffffff)}86.20%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}100%{fill:#94a3b8;fill:var(--q-capdim,#94a3b8)}}
+@keyframes g4{0%,62.06%{stroke-dashoffset:10}82.75%{stroke-dashoffset:-100}100%{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion: reduce){.base,.glow,.cap{animation:none!important}}
+</style>
+<rect class="bg" width="1000" height="596" fill="#0f172a"/>
+<text class="ti" x="20" y="28" fill="#e2e8f0" font-family="sans-serif" font-size="18" font-weight="bold">Propose a change</text>
+<g class="wire s1"><path class="base" d="M219 87Q240 127 261 87" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/><path class="glow" d="M219 87Q240 127 261 87" pathLength="100" fill="none" stroke="#fde047" stroke-width="4" stroke-dasharray="10 200" stroke-dashoffset="10"/><circle class="bd" cx="240" cy="107" r="11" fill="#1e293b" stroke="#cbd5e1"/><text class="bt" x="240" y="111" fill="#e2e8f0" font-family="sans-serif" font-size="12" text-anchor="middle">1</text></g>
+<g class="wire s2"><path class="base" d="M459 87Q490 130 521 87" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/><path class="glow" d="M459 87Q490 130 521 87" pathLength="100" fill="none" stroke="#fde047" stroke-width="4" stroke-dasharray="10 200" stroke-dashoffset="10"/><circle class="bd" cx="490" cy="108" r="11" fill="#1e293b" stroke="#cbd5e1"/><text class="bt" x="490" y="112" fill="#e2e8f0" font-family="sans-serif" font-size="12" text-anchor="middle">2</text></g>
+<g class="wire s3"><path class="base" d="M719 87Q750 130 781 87" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/><path class="glow" d="M719 87Q750 130 781 87" pathLength="100" fill="none" stroke="#fde047" stroke-width="4" stroke-dasharray="10 200" stroke-dashoffset="10"/><circle class="bd" cx="750" cy="108" r="11" fill="#1e293b" stroke="#cbd5e1"/><text class="bt" x="750" y="112" fill="#e2e8f0" font-family="sans-serif" font-size="12" text-anchor="middle">3</text></g>
+<g class="wire s4"><path class="base" d="M880 129Q852 171 880 213" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/><path class="glow" d="M880 129Q852 171 880 213" pathLength="100" fill="none" stroke="#fde047" stroke-width="4" stroke-dasharray="10 200" stroke-dashoffset="10"/><circle class="bd" cx="866" cy="171" r="11" fill="#1e293b" stroke="#cbd5e1"/><text class="bt" x="866" y="175" fill="#e2e8f0" font-family="sans-serif" font-size="12" text-anchor="middle">4</text></g>
+<g class="node" opacity="1"><rect class="cd" x="20" y="45" width="200" height="84" rx="10" fill="#1e293b" stroke="#2dd4bf" stroke-width="2"/><text class="nl" x="120" y="81" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">Planner</text></g>
+<g class="node" opacity="1"><rect class="cd" x="260" y="45" width="200" height="84" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text class="nl" x="360" y="81" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">/sdd-propose</text><text class="ns" x="360" y="103" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">…e/skills/sdd-propose/SKILL.md</text></g>
+<g class="node" opacity="1"><rect class="cd" x="520" y="45" width="200" height="84" rx="10" fill="#1e293b" stroke="#e879f9" stroke-width="2"/><text class="nl" x="620" y="81" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">propose-context</text><text class="ns" x="620" y="103" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">src/core/propose_context.go</text></g>
+<g class="node" opacity="1"><rect class="cd" x="780" y="45" width="200" height="84" rx="10" fill="#1e293b" stroke="#e879f9" stroke-width="2"/><text class="nl" x="880" y="81" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">change.sdd.md</text><text class="ns" x="880" y="103" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">src/core/change.go</text></g>
+<g class="node" opacity="0.35"><rect class="cd" x="520" y="213" width="200" height="84" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text class="nl" x="620" y="249" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">/sdd-apply</text><text class="ns" x="620" y="271" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">…ore/skills/sdd-apply/SKILL.md</text></g>
+<g class="node" opacity="0.35"><rect class="cd" x="260" y="213" width="200" height="84" rx="10" fill="#1e293b" stroke="#e879f9" stroke-width="2"/><text class="nl" x="360" y="249" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">finish-apply</text><text class="ns" x="360" y="271" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">src/core/finish.go</text></g>
+<g class="node" opacity="0.35"><rect class="cd" x="20" y="213" width="200" height="84" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text class="nl" x="120" y="249" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">/sdd-archive</text><text class="ns" x="120" y="271" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">…e/skills/sdd-archive/SKILL.md</text></g>
+<g class="node" opacity="0.35"><rect class="cd" x="20" y="392" width="200" height="84" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/><text class="nl" x="120" y="428" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">contract.sdd.md</text><text class="ns" x="120" y="450" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">src/core/living.go</text></g>
+<g class="node" opacity="1"><rect class="cd" x="780" y="213" width="200" height="84" rx="10" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><text class="nl" x="880" y="249" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">Issue tracker</text><text class="ns" x="880" y="271" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">src/core/tracker_lifecycle.go</text></g>
+<g class="node" opacity="0.35"><rect class="cd" x="260" y="392" width="200" height="84" rx="10" fill="#1e293b" stroke="#fb923c" stroke-width="2"/><text class="nl" x="360" y="428" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">Sync daemon</text><text class="ns" x="360" y="450" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">src/core/sync_daemon.go</text></g>
+<g class="node" opacity="0.35"><rect class="cd" x="520" y="392" width="200" height="84" rx="10" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><text class="nl" x="620" y="428" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">Wiki</text><text class="ns" x="620" y="450" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">src/core/wiki/wiki.go</text></g>
+<text class="cap s1" x="20" y="520" fill="#cbd5e1" font-family="sans-serif" font-size="13">1. Planner → /sdd-propose: asks for a change</text>
+<text class="cap s2" x="20" y="540" fill="#cbd5e1" font-family="sans-serif" font-size="13">2. /sdd-propose → propose-context: reads packages, overlap, past promises</text>
+<text class="cap s3" x="20" y="560" fill="#cbd5e1" font-family="sans-serif" font-size="13">3. propose-context → change.sdd.md: writes the plan and its phases</text>
+<text class="cap s4" x="20" y="580" fill="#cbd5e1" font-family="sans-serif" font-size="13">4. change.sdd.md → Issue tracker: links or opens the issue</text>
+</svg>
