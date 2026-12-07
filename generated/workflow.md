@@ -42,6 +42,8 @@
 
 ![Propose a change](assets/generated/workflow__propose.svg)
 
+_Other boxes of this diagram:_ [/sdd-apply](workflow#apply-the-commands) · [finish-apply](workflow#apply-the-accepted-phases) · [/sdd-archive](workflow#archive-the-commands) · [contract.sdd.md](workflow#archive-and-publish) · [Sync daemon](workflow#coordinate-sessions) · [Wiki](workflow#archive-and-publish)
+
 ```mermaid
 flowchart LR
   planner["Planner"]
@@ -55,9 +57,9 @@ flowchart LR
   plan -->|4 links or opens the issue| tracker
 ```
 
-_Not in this flow:_ [/sdd-apply](workflow#apply-the-commands) · [finish-apply](workflow#apply-the-accepted-phases) · [/sdd-archive](workflow#archive-the-commands) · [contract.sdd.md](workflow#archive-and-publish) · [Sync daemon](workflow#coordinate-sessions) · [Wiki](workflow#archive-and-publish)
-
 ![Apply the accepted phases](assets/generated/workflow__apply.svg)
+
+_Other boxes of this diagram:_ [Planner](workflow#propose-a-change) · [/sdd-propose](workflow#propose-the-commands) · [propose-context](workflow#propose-a-change) · [contract.sdd.md](workflow#archive-and-publish) · [Issue tracker](workflow#propose-a-change) · [Sync daemon](workflow#coordinate-sessions) · [Wiki](workflow#archive-and-publish)
 
 ```mermaid
 flowchart LR
@@ -70,9 +72,9 @@ flowchart LR
   finish -->|3 exits 0: verify, coverage, diff check| archive
 ```
 
-_Not in this flow:_ [Planner](workflow#propose-a-change) · [/sdd-propose](workflow#propose-the-commands) · [propose-context](workflow#propose-a-change) · [contract.sdd.md](workflow#archive-and-publish) · [Issue tracker](workflow#propose-a-change) · [Sync daemon](workflow#coordinate-sessions) · [Wiki](workflow#archive-and-publish)
-
 ![Archive and publish](assets/generated/workflow__archive.svg)
+
+_Other boxes of this diagram:_ [Planner](workflow#propose-a-change) · [/sdd-propose](workflow#propose-the-commands) · [propose-context](workflow#propose-a-change) · [change.sdd.md](workflow#propose-a-change) · [/sdd-apply](workflow#apply-the-commands) · [finish-apply](workflow#apply-the-accepted-phases) · [Sync daemon](workflow#coordinate-sessions)
 
 ```mermaid
 flowchart LR
@@ -85,9 +87,9 @@ flowchart LR
   wiki -->|3 the issue is closed and commented| tracker
 ```
 
-_Not in this flow:_ [Planner](workflow#propose-a-change) · [/sdd-propose](workflow#propose-the-commands) · [propose-context](workflow#propose-a-change) · [change.sdd.md](workflow#propose-a-change) · [/sdd-apply](workflow#apply-the-commands) · [finish-apply](workflow#apply-the-accepted-phases) · [Sync daemon](workflow#coordinate-sessions)
-
 ![Coordinate sessions](assets/generated/workflow__sync.svg)
+
+_Other boxes of this diagram:_ [/sdd-propose](workflow#propose-the-commands) · [propose-context](workflow#propose-a-change) · [/sdd-apply](workflow#apply-the-commands) · [finish-apply](workflow#apply-the-accepted-phases) · [/sdd-archive](workflow#archive-the-commands) · [contract.sdd.md](workflow#archive-and-publish) · [Wiki](workflow#archive-and-publish)
 
 ```mermaid
 flowchart LR
@@ -99,8 +101,6 @@ flowchart LR
   sync -->|2 keeps the lease, reports progress| plan
   plan -->|3 mirrors status| tracker
 ```
-
-_Not in this flow:_ [/sdd-propose](workflow#propose-the-commands) · [propose-context](workflow#propose-a-change) · [/sdd-apply](workflow#apply-the-commands) · [finish-apply](workflow#apply-the-accepted-phases) · [/sdd-archive](workflow#archive-the-commands) · [contract.sdd.md](workflow#archive-and-publish) · [Wiki](workflow#archive-and-publish)
 
 [Edit in draw.io](assets/generated/workflow.drawio)
 
