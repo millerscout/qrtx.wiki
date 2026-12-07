@@ -37,5 +37,5 @@ svg.q-flow [stroke="#94a3b8"]{stroke:var(--q-s13,#94a3b8)}
 </style>
 <rect class="bg" width="1110" height="516" fill="#0f172a"/>
 <text class="ti" x="20" y="28" fill="#e2e8f0" font-family="sans-serif" font-size="18" font-weight="bold">Code: src/qrtx-tracker-github</text>
-<g class="node" opacity="1"><rect class="cd" x="20" y="45" width="200" height="84" rx="10" fill="#1e293b" stroke="#e879f9" stroke-width="2"/><text class="nl" x="120" y="81" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">(0) main.go</text><text class="ns" x="120" y="103" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">…c/qrtx-tracker-github/main.go</text></g>
+<g class="node nb0" opacity="1" style="transform-box:view-box;transform-origin:120px 95px"><rect class="cd" x="20" y="45" width="200" height="100" rx="10" fill="#1e293b" stroke="#e879f9" stroke-width="2"/><text class="nl" x="120" y="82" fill="#f1f5f9" font-family="sans-serif" font-size="15" text-anchor="middle">(0) main.go</text><text class="ns" x="120" y="105" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">src/qrtx-tracker-github/</text><text class="ns" x="120" y="119" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">main.go</text></g>
 </svg>
